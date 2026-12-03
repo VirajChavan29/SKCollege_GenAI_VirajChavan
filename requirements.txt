@@ -1,0 +1,3 @@
+Dependencies for Insurance Document Q&A Assistant (RAG)
+
+pymupdf sentence-transformers faiss-cpu google-genai gradio numpy
